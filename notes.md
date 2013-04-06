@@ -1,0 +1,12 @@
+Wouldn't it be cool if ...?
+
+* OpenGL 2 renderer
+  * including normal maps, parallax occlusion mapping, DOF, HDR, optional geometry shaders where useful (billboarding), Z Prepass, alpha sorting
+* Bullet Physics engine
+* C++ rewrite (std::string, classes etc.)
+* better bots (lifts, free roaming etc.)
+* Oculus Rift
+* Razer Hydra
+* multi-monitor (even without hardware support)
+* better gui system (relative + absolute coordinates)
+* Lua for gamecode?
