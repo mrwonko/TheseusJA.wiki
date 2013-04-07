@@ -11,3 +11,4 @@ Wouldn't it be cool if ...?
 * better gui system (relative + absolute coordinates)
 * Lua for gamecode?
 * Text shader stage
+* Admin GUI (kick, rcon etc.)
