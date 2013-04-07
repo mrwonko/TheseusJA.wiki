@@ -10,3 +10,4 @@ Wouldn't it be cool if ...?
 * multi-monitor (even without hardware support)
 * better gui system (relative + absolute coordinates)
 * Lua for gamecode?
+* Text shader stage
