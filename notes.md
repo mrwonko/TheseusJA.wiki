@@ -12,3 +12,4 @@ Wouldn't it be cool if ...?
 * Lua for gamecode?
 * Text shader stage
 * Admin GUI (kick, rcon etc.)
+* ssh (for rcon and other stuff containing passwords)
