@@ -13,3 +13,4 @@ Wouldn't it be cool if ...?
 * Text shader stage
 * Admin GUI (kick, rcon etc.)
 * ssh (for rcon and other stuff containing passwords)
+* saving passwords hashed (& salted?) instead of plaintext
