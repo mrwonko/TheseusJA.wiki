@@ -15,3 +15,4 @@ Wouldn't it be cool if ...?
 * ssh (for rcon and other stuff containing passwords)
 * saving passwords hashed (& salted?) instead of plaintext
 * pixels-per-unit based LODs
+* soft particles
