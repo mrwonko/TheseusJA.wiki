@@ -17,3 +17,4 @@ Wouldn't it be cool if ...?
 * pixels-per-unit based LODs
 * soft particles
 * Coop
+* DDS support
