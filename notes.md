@@ -16,3 +16,4 @@ Wouldn't it be cool if ...?
 * saving passwords hashed (& salted?) instead of plaintext
 * pixels-per-unit based LODs
 * soft particles
+* Coop
