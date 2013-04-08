@@ -18,3 +18,4 @@ Wouldn't it be cool if ...?
 * soft particles
 * Coop
 * DDS support
+* Level streaming
