@@ -3,7 +3,7 @@ Wouldn't it be cool if ...?
 * OpenGL 2 renderer
   * including normal maps, parallax occlusion mapping, DOF, HDR, optional geometry shaders where useful (billboarding), Z Prepass, alpha sorting
 * Bullet Physics engine
-* C++ rewrite (std::string, classes etc.)
+* C++ rewrite (std::string, classes etc.) - careful with interfaces! different STL implementations! Custom library or STLPort.
 * better bots (lifts, free roaming etc.)
 * Oculus Rift
 * Razer Hydra
